@@ -1,0 +1,7 @@
+patientId,name,age,gender,heartRate,temperature,spo2,timestamp
+P001,John Doe,45,Male,72,36.6,98,2023-10-27T10:00:00Z
+P001,John Doe,45,Male,115,38.5,96,2023-10-27T10:30:00Z
+P001,John Doe,45,Male,125,39.2,88,2023-10-27T11:00:00Z
+P002,Jane Smith,34,Female,55,36.2,99,2023-10-27T10:00:00Z
+P002,Jane Smith,34,Female,58,36.4,99,2023-10-27T10:15:00Z
+P003,Bob Brown,60,Male,88,37.0,85,2023-10-27T12:00:00Z
